@@ -7,8 +7,7 @@ import {
   Row,
   Col,
   Card,
-  Button,
-  Form,
+  Button
 } from "react-bootstrap";
 
 import "./App.css";
@@ -28,7 +27,6 @@ function App() {
               <Nav.Link href="#hackers">Hackers</Nav.Link>
               <Nav.Link href="#areas">Áreas</Nav.Link>
               <Nav.Link href="#ferramentas">Ferramentas</Nav.Link>
-              <Nav.Link href="#contato">Contato</Nav.Link>
             </Nav>
           </Navbar.Collapse>
         </Container>
@@ -41,8 +39,7 @@ function App() {
               <h1>Cyber Security</h1>
 
               <p>
-                Site desenvolvido Para fins educacionais.
-                by: Rafael
+                Site desenvolvido para fins educacionais
               </p>
 
               <Button variant="success">Saiba Mais</Button>
@@ -70,8 +67,8 @@ function App() {
                   <Card.Title>White Hat</Card.Title>
 
                   <Card.Text>
-                    Hackers éticos que trabalham ajudando empresas a
-                    encontrarem falhas de segurança.
+                    Hackers éticos que ajudam empresas a encontrarem
+                    vulnerabilidades.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -83,8 +80,8 @@ function App() {
                   <Card.Title>Black Hat</Card.Title>
 
                   <Card.Text>
-                    Criminosos digitais que invadem sistemas para roubo
-                    de informações.
+                    Criminosos digitais que roubam informações e invadem
+                    sistemas.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -96,8 +93,7 @@ function App() {
                   <Card.Title>Gray Hat</Card.Title>
 
                   <Card.Text>
-                    Pessoas que encontram falhas sem autorização, mas
-                    normalmente sem intenções criminosas.
+                    Pessoas que encontram falhas sem autorização oficial.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -117,7 +113,7 @@ function App() {
                   <Card.Title>Pentest</Card.Title>
 
                   <Card.Text>
-                    Testes de invasão para encontrar vulnerabilidades.
+                    Testes de invasão para análise de vulnerabilidades.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -129,7 +125,7 @@ function App() {
                   <Card.Title>Forense</Card.Title>
 
                   <Card.Text>
-                    Investigação de ataques digitais e análise de dados.
+                    Investigação de ataques e análise de evidências.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -141,7 +137,7 @@ function App() {
                   <Card.Title>Cloud</Card.Title>
 
                   <Card.Text>
-                    Proteção de serviços e sistemas em nuvem.
+                    Segurança de sistemas e servidores em nuvem.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -153,7 +149,7 @@ function App() {
                   <Card.Title>Web Security</Card.Title>
 
                   <Card.Text>
-                    Segurança de sites e aplicações web.
+                    Proteção de sites e aplicações web.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -173,7 +169,7 @@ function App() {
                   <Card.Title>Wireshark</Card.Title>
 
                   <Card.Text>
-                    Ferramenta usada para analisar pacotes de rede.
+                    Ferramenta utilizada para análise de redes.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -185,7 +181,7 @@ function App() {
                   <Card.Title>Nmap</Card.Title>
 
                   <Card.Text>
-                    Utilizado para escaneamento de portas e redes.
+                    Utilizado para escaneamento de portas e dispositivos.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -197,7 +193,7 @@ function App() {
                   <Card.Title>Burp Suite</Card.Title>
 
                   <Card.Text>
-                    Ferramenta bastante usada em testes de segurança web.
+                    Ferramenta usada em testes de segurança web.
                   </Card.Text>
                 </Card.Body>
               </Card>
@@ -206,10 +202,8 @@ function App() {
         </Container>
       </section>
 
-     
-
       <footer className="footer">
-        <p>Projeto React RAFAEL 303 - Cyber Security</p>
+        <p>Projeto React rafael 303 - Cyber Security</p>
       </footer>
     </div>
   );
